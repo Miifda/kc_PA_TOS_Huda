@@ -1,0 +1,42 @@
+<component name="InspectionProjectProfileManager">
+  <profile version="1.0">
+    <option name="myName" value="Project Default" />
+    <inspection_tool class="PyPackageRequirementsInspection" enabled="true" level="WARNING" enabled_by_default="true">
+      <option name="ignoredPackages">
+        <list>
+          <option value="Django" />
+          <option value="mysqlclient" />
+          <option value="Pillow" />
+          <option value="python-decouple" />
+          <option value="django-widget-tweaks" />
+          <option value="django-crispy-forms" />
+          <option value="crispy-tailwind" />
+          <option value="pytz" />
+          <option value="Flask" />
+          <option value="Flask-SQLAlchemy" />
+          <option value="Flask-Login" />
+          <option value="Flask-WTF" />
+          <option value="Flask-Caching" />
+          <option value="Flask-Mail" />
+          <option value="mysql-connector-python" />
+          <option value="Werkzeug" />
+          <option value="WTForms" />
+          <option value="python-dotenv" />
+          <option value="qrcode" />
+          <option value="reportlab" />
+          <option value="openpyxl" />
+          <option value="python-dateutil" />
+          <option value="requests" />
+          <option value="gunicorn" />
+          <option value="pandas" />
+          <option value="flask" />
+          <option value="flask-sqlalchemy" />
+          <option value="flask-cors" />
+          <option value="pymysql" />
+          <option value="anthropic" />
+          <option value="cryptography" />
+        </list>
+      </option>
+    </inspection_tool>
+  </profile>
+</component>
